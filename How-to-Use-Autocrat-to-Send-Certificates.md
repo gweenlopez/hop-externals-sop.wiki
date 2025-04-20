@@ -21,10 +21,6 @@ Certificate of Participation
 Awarded to: {{Name}}
 For attending: {{Event}}
 
-markdown
-Copy
-Edit
-
 3. **Open Google Sheet → Extensions → Autocrat**
 - Create new merge job
 - Link to your certificate template
