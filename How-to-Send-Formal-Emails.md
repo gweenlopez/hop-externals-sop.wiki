@@ -59,3 +59,18 @@ Mention any deadlines or actions expected.
 Example:
 
 We look forward to your favorable response. Kindly let us know on or before [Date].
+
+4. Signature
+Always end with a proper signature format:
+
+text
+Copy
+Edit
+Best regards,
+
+[Full Name]  
+Director for Externals  
+PUP House of Parliamentarians  
+[Official Email Address]  
+[Contact Number (if applicable)]
+✅ Add the official logo as an email signature if available.
