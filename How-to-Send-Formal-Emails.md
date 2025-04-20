@@ -2,75 +2,55 @@
 
 This guide outlines the steps for drafting, formatting, and sending formal emails on behalf of the **Externals Committee** of the **PUP House of Parliamentarians**.
 
----
-
 ## 🧭 Purpose
 To maintain professionalism, clarity, and consistency in all external communications with partners, organizations, speakers, and sponsors.
-
----
 
 ## ✉️ Step-by-Step Guide
 
 ### 1. Use the Official Org Email
-- Always use the official organizational email address:
-  > `puphouseofparliamentarians@gmail.com`
-- If using a personal email (only if authorized), always CC the official email.
-
----
+- Use: `puphouseofparliamentarians@gmail.com`
+- If using a personal email (only if authorized), CC the official org email.
 
 ### 2. Subject Line Format
-Make the subject **clear, professional, and specific**.
-
-Example formats:
+Examples:
 - `Partnership Invitation – [Event Name]`
 - `Certificate Release – [Event Name]`
 - `Follow-Up: [Previous Email Subject]`
 
----
-
 ### 3. Email Body Structure
-Always follow this flow:
 
-#### a. Salutation
-```text
-Dear [Recipient Name or Title],
+**a. Salutation**  
+`Dear [Recipient Name or Title],`
 
-b. Introduction
-State your name, position, and the organization (PUP HOP).
+**b. Introduction**  
+Introduce yourself, your role, and the purpose of the email.
 
-Briefly mention the purpose of the email.
+**c. Main Content**  
+- Explain the request/invitation
+- Be concise and attach necessary files
 
-Example:
+**d. Closing**  
+- Thank them
+- Mention deadlines if applicable
 
-My name is Hannah, the Director for Externals of PUP House of Parliamentarians. I am reaching out regarding...
+### 4. Signature
+Best regards,
+[Full Name]
+Director for Externals
+PUP House of Parliamentarians
+[Email]
+[Phone (optional)]
 
-c. Main Content
-Clearly explain the request, invitation, or information.
-
-Be concise but thorough.
-
-Mention attached files if any (e.g., primer, letter, forms).
-
-d. Closing
-Thank them for their time.
-
-Mention any deadlines or actions expected.
-
-Example:
-
-We look forward to your favorable response. Kindly let us know on or before [Date].
-
-4. Signature
-Always end with a proper signature format:
-
-text
+markdown
 Copy
 Edit
-Best regards,
 
-[Full Name]  
-Director for Externals  
-PUP House of Parliamentarians  
-[Official Email Address]  
-[Contact Number (if applicable)]
-✅ Add the official logo as an email signature if available.
+### 📎 Attachments Checklist
+- [ ] Primer  
+- [ ] Letter (PDF)  
+- [ ] Response Form
+
+### 🧼 Etiquette
+- BCC for multiple recipients  
+- Avoid casual language  
+- Follow up after 2–3 business days
