@@ -24,10 +24,6 @@ Subject: Thank you, <<Name>>
 Hi <<Name>>,
 We appreciate your participation in <<Event>>.
 
-markdown
-Copy
-Edit
-
 3. Go to **Extensions → Mail Merge with Gmail**
 - Link the Sheet
 - Select sender
