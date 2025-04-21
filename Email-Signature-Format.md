@@ -22,5 +22,5 @@ Hannah Lopez
 Director for Internals
 House of Parliamentarians
 hop.externals@gmail.com
-[PUP HOP Website] (https://puphop.carrd.co/?fbclid=IwZXh0bgNhZW0CMTEAAR6EKs9wFC8zThGzcn_H-h6Y30s1FQOB_AqEm7ew9WqQ3DzsbEFAjuJI6vOc_w_aem_9zv-eE8q6l_wot4tl-Cg2g&utm_source=Klaviyo&utm_medium=campaign&_kx=hOKoRA-ZsQA1ijt_tcaaB4wUEmuXH9BapYVCLiWcxfmCA-tZNfoajPJ4Sj3qtOey.Yq72r5)
+[PUP HOP Website](https://puphop.carrd.co/?fbclid=IwZXh0bgNhZW0CMTEAAR6EKs9wFC8zThGzcn_H-h6Y30s1FQOB_AqEm7ew9WqQ3DzsbEFAjuJI6vOc_w_aem_9zv-eE8q6l_wot4tl-Cg2g&utm_source=Klaviyo&utm_medium=campaign&_kx=hOKoRA-ZsQA1ijt_tcaaB4wUEmuXH9BapYVCLiWcxfmCA-tZNfoajPJ4Sj3qtOey.Yq72r5)
 
