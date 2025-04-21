@@ -47,6 +47,6 @@ hop.externals@gmail.com
 
 ## 📺 Video Resource
 
-[📽️ How to Create a Professional Email Signature in Gmail](https://www.youtube.com/watch?v=KyXvyYVkjKI)
+[📽️ How to Create a Professional Email Signature in Gmail](https://www.youtube.com/watch?v=q3IINRnmKfQ)
 
 
