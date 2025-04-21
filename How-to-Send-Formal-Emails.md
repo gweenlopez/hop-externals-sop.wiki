@@ -26,9 +26,9 @@ Keep it concise and specific.
 
 <pre><code>
 Dear [Title & Name of the Recipient],
-
-Use formal greetings. Use "Sir/Ma'am" if unsure of name.
 </code></pre>
+
+Use formal greetings. If unsure of the recipient’s name, use “Sir/Ma'am.”
 
 ---
 
@@ -42,11 +42,9 @@ Introduce yourself and your role.
 #### b. Main Body
 <pre><code>
 I am [Full Name], the [Position] of MSP House of Parliamentarians, reaching out regarding...
-
-Briefly explain your request/invitation.
-
-Attach supporting documents (letter, form, etc.).
 </code></pre>
+
+Briefly explain your request or invitation. Attach supporting documents (letter, form, etc.).
 
 #### c. Call to Action / Next Steps
 <pre><code>
@@ -63,19 +61,19 @@ Best regards,
 [Position]  
 House of Parliamentarians  
 [Email Address]  
-[Attachment Checklist]  
+[Optional Note: Website, attachments, links]
 </code></pre>
 
 ---
 
-### 📥 Sample Email Output
+## 📥 Sample Email Output
 
 <pre><code>
 Subject: Partnership Invitation – 7th MSP MUN Congress
 
 Dear Mr. Reyes,
 
-I hope this message finds you well. I am Hannah Lopez, the Director for Internals of the MSP House of Parliamentarians. We are inviting your organization to take part in our upcoming Congress.
+I hope this message finds you well. I am Hannah Lopez, the Director for Internals of the MSP House of Parliamentarians.
 
 Attached here are the project primer and the confirmation form. Should you have any questions, feel free to reply to this thread.
 
@@ -88,5 +86,10 @@ House of Parliamentarians
 hop.externals@gmail.com  
 No website yet – send official mail  
 📎 Primer, confirmation form  
-📺 https://www.youtube.com/watch?v=Ue9N2WQeG1c
 </code></pre>
+
+---
+
+## 📺 Tutorial Video (For visual learners)
+
+[📽️ Watch: How to Write a Professional Email](https://www.youtube.com/watch?v=Ue9N2WQeG1c)
