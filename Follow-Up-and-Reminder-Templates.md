@@ -54,5 +54,5 @@ Sincerely,
 
 ## 📺 Recommended Video
 
-[📽️ How to Write a Follow-Up Email After No Response](https://www.youtube.com/watch?v=YqJhU-p5ZGA)
+[📽️ How to Write a Follow-Up Email After No Response](https://www.youtube.com/watch?v=_sYjENAmD14)
 
