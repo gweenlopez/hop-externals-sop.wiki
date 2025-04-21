@@ -7,10 +7,15 @@ Standardized email signatures ensure clarity and professionalism when communicat
 ## 📐 Format Template
 
 Best regards,
+
 [Full Name]
+
 [Position]
+
 [Committee or Organization]
+
 [Official Email Address]
+
 [Optional: Website, Contact Info]
 
 ---
