@@ -92,4 +92,4 @@ No website yet – send official mail
 
 ## 📺 Tutorial Video (For visual learners)
 
-[📽️ Watch: How to Write a Professional Email](https://www.youtube.com/watch?v=Ue9N2WQeG1c)
+[📽️ Watch: How to Write a Professional Email](https://www.youtube.com/watch?v=SMnjShkHCug)
