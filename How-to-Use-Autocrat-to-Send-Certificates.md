@@ -30,4 +30,4 @@ This guide explains how to use **Autocrat**, a Google Sheets add-on, to automate
    - Click "Run" to generate and email certificates.
 
 ## 📹 Sample Tutorial
-[Watch this video](https://www.youtube.com/watch?v=ZyDUdkUENzE)
+[Watch this video](https://www.youtube.com/watch?v=-T-C_yE4Idw)
