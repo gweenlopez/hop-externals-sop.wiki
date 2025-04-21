@@ -1,32 +1,33 @@
-# 🏆 How to Use Autocrat to Send Certificates
+# 🧾 How to Use Autocrat to Send Certificates
 
-## 🎯 Purpose
-To automatically generate and send certificates via email after form submission.
+This guide explains how to use **Autocrat**, a Google Sheets add-on, to automate the generation and email distribution of certificates.
 
-## 📋 Tools Needed
-- Google Forms (feedback or attendance)
-- Google Sheets (linked to form)
-- Google Doc (certificate template)
+## 🔧 Tools Needed
+- Google Sheets
+- Google Docs (Certificate template)
 - Autocrat Add-on
 
-## 🛠 Setup Steps
+## 📄 Step-by-Step Guide
 
-1. **Create a Google Form**
-- Collect Email + Name + Event
-- Link it to a Sheet
+1. **Prepare Your Data**
+   - In a Google Sheet, list the recipients’ names, emails, and other certificate fields.
 
-2. **Prepare Certificate Template (Google Doc)**  
-Use merge tags:
-Certificate of Participation
-Awarded to: {{Name}}
-For attending: {{Event}}
+2. **Create a Certificate Template**
+   - Use Google Docs and add merge tags like `{{Name}}`, `{{Event}}`, etc.
 
-3. **Open Google Sheet → Extensions → Autocrat**
-- Create new merge job
-- Link to your certificate template
-- Map `{{Name}}` to Sheet column
-- Choose PDF output
-- Set to email as attachment
-- Trigger: **on form submit**
+3. **Install Autocrat**
+   - In Google Sheets, go to `Extensions > Add-ons > Get Add-ons`, search for "Autocrat", and install it.
 
-✅ Done! Every form responder gets a certificate instantly.
+4. **Set Up Autocrat Job**
+   - Open Autocrat from `Extensions > Autocrat > Launch`.
+   - Click `New Job`, name your job.
+   - Link your template and map tags to sheet columns.
+   - Set file type (PDF is standard).
+   - Set merge condition (optional).
+   - Enable email sending and customize the subject & body.
+
+5. **Run the Job**
+   - Click "Run" to generate and email certificates.
+
+## 📹 Sample Tutorial
+[Watch this video](https://www.youtube.com/watch?v=ZyDUdkUENzE)
