@@ -46,4 +46,4 @@ Thank you for attending the event hosted by UP MSP. Please see your certificate 
 
 ## 📺 Tutorial Video
 
-[📽️ How to Use Mail Merge with Gmail and Google Sheets](https://www.youtube.com/watch?v=EHhKQb6S2Qg)
+[📽️ How to Use Mail Merge with Gmail and Google Sheets](https://www.youtube.com/watch?v=do9ujnZLIC4)
